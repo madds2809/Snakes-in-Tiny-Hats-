@@ -1,0 +1,46 @@
+body {
+    font-family: 'Franklin Gothic Medium';
+    line-height: 2;
+    margin: 100;
+    background-image: url(https://i.imgur.com/p0BQZ4v.gif);
+    color: #F56F27;
+    text-align: center;
+}
+
+header, footer {
+  padding: 1rem;
+}
+
+img {
+  max-width: 300px;
+  height: auto;
+}
+h1 {
+    font-size: 3rem;
+    color: #FF5733;
+}
+h2 {
+    font-size: 2rem;
+    color: #C70039;
+}
+p {
+    font-size: 1.2rem;
+}
+a {
+    color: #900C3F;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}           
+.snakey {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: rgba(207, 255, 214, 0.8);
+    border-radius: 10px;
+}
+
+
+
+
